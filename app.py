@@ -54,3 +54,7 @@ def world_time():
 # 启动服务
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=8080, debug=True)
+# # 修改完代码后
+# git add .
+# git commit -m "修改说明"
+# git push
