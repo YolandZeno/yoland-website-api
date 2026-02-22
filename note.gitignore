@@ -1,0 +1,82 @@
+
+
+# ===================== Git 忽略规则笔记 =====
+# 最后更新：2026-02-22
+# 在项目根目录创建 .gitignore 文件
+# 写入以下内容：
+                        # # *.ps1          # 忽略所有 .ps1 结尾的文件
+                        # # test.py        # 忽略 test.py
+                        # # __pycache__/   # 忽略整个文件夹
+                        # # 当你运行 git add . 时，Git 会：
+
+                        # # 扫描所有文件
+
+                        # # 对照 .gitignore 的黑名单
+
+                        # # 只添加不在黑名单的文件
+
+                        # # 实际效果：
+
+                        # # text
+                        # # git add . 实际添加的是：
+                        # # ✅ app.py
+                        # # ✅ requirements.txt  
+                        # # ✅ Dockerfile
+                        # # ✅ .gitignore 本身
+
+                        # # ❌ log.ps1（被忽略）
+                        # # ❌ test.py（被忽略）
+                        # # ❌ __pycache__/（被忽略）
+                        # #                         忽略规则的语法
+                        # # 1. 通配符 *
+                        # # text
+                        # # *.log      # 忽略所有 .log 文件
+                        # # temp.*     # 忽略 temp.txt, temp.py 等
+                        # # 2. 具体文件名
+                        # # text
+                        # # secret.py  # 只忽略这一个文件
+                        # # 3. 文件夹
+                        # # text
+                        # # __pycache__/     # 忽略整个文件夹
+                        # # build/           # 忽略 build 文件夹
+                        # # 4. 注释
+                        # # text
+                        # # # 这是注释，不会生效
+                        # # 5. 取反 !
+                        # # text
+                        # # *.log          # 忽略所有 .log 文件
+                        # # !important.log # 但是 important.log 要保留
+
+                        # # 查看哪些文件会被忽略
+                        # git status --ignored
+
+                        # # 会显示：
+                        # # Ignored files:
+                        # #   log.ps1
+                        # #   __pycache__/
+                        什么时候用忽略规则
+                        # 场景	                     是否忽略	           原因
+                        # 源代码文件 (.py)	            ❌ 不忽略	必须上传才能运行
+                        # 依赖清单 (requirements.txt)	❌ 不忽略	Render 需要它
+                        # 本地脚本 (.ps1)	            ✅ 忽略	    只在你电脑有用
+                        # 缓存文件 (pycache)	        ✅ 忽略	    自动生成，不用上传
+                        # 敏感信息 (config.json)	    ✅ 忽略	    里面有密码密钥
+                        # 大文件 (data.zip)	            ✅ 忽略	    GitHub 有大小限制
+# 本地脚本文件（不想上传的）
+*.ps1
+
+# Python 临时文件
+__pycache__/
+*.pyc
+
+# VSCode 设置（每个人的习惯不同）
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+# 想添加新的忽略规则,直接在 .gitignore 里新起一行添加就行，比如：
+# 新增：日志文件
+*.log
+
+
