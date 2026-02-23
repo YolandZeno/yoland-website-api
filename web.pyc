@@ -1,0 +1,99 @@
+PS Z:\studyfile\yoland-backend> & C:/Users/ying/Anna/python.exe z:/studyfile/yoland-backend/app.py
+Traceback (most recent call last):
+  File "z:\studyfile\yoland-backend\app.py", line 2, in <module>
+    from flask_cors import CORS
+ModuleNotFoundError: No module named 'flask_cors'
+PS Z:\studyfile\yoland-backend> & C:/Users/ying/Anna/python.exe z:/studyfile/yoland-backend/app.py
+Traceback (most recent call last):
+  File "z:\studyfile\yoland-backend\app.py", line 2, in <module>
+    from flask_cors import CORS
+ModuleNotFoundError: No module named 'flask_cors'
+PS Z:\studyfile\yoland-backend> pip install flask flask-cors
+Requirement already satisfied: flask in c:\users\ying\anna\lib\site-packages (2.2.2)
+Collecting flask-cors
+  Downloading flask_cors-6.0.2-py3-none-any.whl (13 kB)
+Requirement already satisfied: Werkzeug>=2.2.2 in c:\users\ying\anna\lib\site-packages (from flask) (2.2.3)
+Requirement already satisfied: Jinja2>=3.0 in c:\users\ying\appdata\roaming\python\python311\site-packages (from flask) (3.1.6)
+Requirement already satisfied: itsdangerous>=2.0 in c:\users\ying\anna\lib\site-packages (from flask) (2.0.1)
+Requirement already satisfied: click>=8.0 in c:\users\ying\anna\lib\site-packages (from flask) (8.0.4)
+Requirement already satisfied: colorama in c:\users\ying\anna\lib\site-packages (from click>=8.0->flask) (0.4.6)
+Requirement already satisfied: MarkupSafe>=2.0 in c:\users\ying\appdata\roaming\python\python311\site-packages (from Jinja2>=3.0->flask) (3.0.3)
+Installing collected packages: flask-cors
+Successfully installed flask-cors-6.0.2
+PS Z:\studyfile\yoland-backend> python app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. r ir instearr instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.0.110:8080
+Press CTRL+C to quit
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 129-663-520
+127.0.0.1 - - [22/Feb/2026 21:48:30] "GET /api/time HTTP/1.1" 200 -
+127.0.0.1 - - [22/Feb/2026 21:48:32] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [22/Feb/2026 21:49:49] "GET /api/worldtime HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\sessions.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\json\\tag.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\config.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\sessions.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\json\\tag.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\config.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\blueprints.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\sessions.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\json\\tag.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\config.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\blueprints.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\sessions.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\json\\tag.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\config.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\sessions.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\json\\tag.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\config.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\config.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\blueprints.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\blueprints.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\typing.py', reloading
+ * Detected change in 'C:\\Users\\ying\\Anna\\Lib\\site-packages\\flask\\typing.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger is active!
+ * Debugger PIN: 129-663-520
+ * Detected change in 'Z:\\studyfile\\yoland-backend\\app.py', reloading
+ * Detected change in 'Z:\\studyfile\\yoland-backend\\app.py', reloading
+ * Detected change in 'Z:\\studyfile\\yoland-backend\\app.py', reloading
+ * Detected change in 'Z:\\studyfile\\yoland-backend\\app.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 129-663-520
+ * Detected change in 'C:\\Users\\ying\\Anna\\Scripts\\conda-script.py', reloading
+ * Restarting with watchdog (windowsapi)
+ * Debugger is active!
+ * Debugger PIN: 129-663-520
+
+
+import os
+import psycopg2
+from flask import jsonify
+
+@app.route('/db-test')
+def db_test():
+    try:
+        conn = psycopg2.connect(os.environ.get('DATABASE_URL'))
+        cur = conn.cursor()
+        cur.execute('SELECT version()')
+        version = cur.fetchone()
+        cur.close()
+        conn.close()
+        return jsonify({"status": "connected", "version": version[0]})
+    except Exception as e:
+        return jsonify({"status": "error", "message": str(e)})
